@@ -20,7 +20,7 @@
   
 - 🌱 **_Actualmente estoy aprendiendo a programar con Python y algunos cursos de diplomado basados en Inteligencia Artificial._**
 
-## **_[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&pause=2500&color=FFF000&vCenter=true&random=false&width=1500&lines=Datos+de+Contacto+!+!+!+!)](https://git.io/typing-svg)_**
+## **_[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&pause=2500&color=FFF000&vCenter=true&random=false&width=1500&lines=Datos+de+Contacto+!+!+!+!+!)](https://git.io/typing-svg)_**
 
 📫 **_Cómo contactarme: Ante algunas consultas, dudas, inquietudes y/o sugerencias, hacerles llegar a uno de los siguientes contactos a continuación:_**
   
