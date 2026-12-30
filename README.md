@@ -18,7 +18,7 @@
   
 - 🔭 **_Actualmente me encuentro trabajando con Bootstrap 5 y algunos otros recursos acerca de Javascript._**
   
-- 🌱 **_Actualmente estoy aprendiendo a programar con Python y algunos cursos de diplomado basados en Inteligencia Artificial._**
+- 🌱 **_Actualmente estoy aprendiendo a programar con Python y algunos cursos de diplomado acerca de la Inteligencia Artificial._**
 
 ## **_[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&pause=2500&color=FFF000&vCenter=true&random=false&width=1500&lines=Datos+de+Contacto+!+!+!+!+!)](https://git.io/typing-svg)_**
 
